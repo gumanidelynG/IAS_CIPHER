@@ -118,7 +118,13 @@ textarea::placeholder {
   margin-bottom: 30px;
   flex-wrap: wrap;
 }
-
+.description {
+  margin-top: 18px;
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  text-align: center;
+  line-height: 1.5;
+}
 button {
   background: transparent;
   color: var(--accent);
